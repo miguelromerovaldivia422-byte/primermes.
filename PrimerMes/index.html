@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+
+<html lang="es">
+
+
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Feliz Primer Mes ❤️</title>
+
+
+
+    <!-- Swiper -->
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+
+
+
+    <!-- Tus estilos -->
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+
+<body>
+
+
+
+    <!-- Fondo -->
+
+    <div id="stars"></div>
+
+    <div id="hearts"></div>
+
+    <div id="petals"></div>
+
+    <div id="sparkles"></div>
+
+
+
+    <!-- Pantalla 1 -->
+
+    <section id="pantalla1" class="pantalla">
+
+
+
+        <div class="card">
+
+
+
+            <h1 id="texto"></h1>
+
+
+
+            <p id="mensaje"></p>
+
+
+
+            <button onclick="continuar()">
+
+                Comenzar nuestra historia ❤️
+
+            </button>
+
+
+
+        </div>
+
+
+
+    </section>
+
+
+
+    <!-- Pantalla 2 -->
+
+
+
+    <section id="pantalla2" class="pantalla oculto">
+
+
+
+        <div class="capitulo">
+
+
+
+            <h1>Capítulo 1 ❤️</h1>
+
+
+
+            <h2>Hace un mes comenzó nuestra historia...</h2>
+
+
+
+            <p>
+
+                Desde el 03 de junio mi vida cambió por completo.
+
+                Gracias por llegar a mi vida y hacerme tan feliz.
+
+            </p>
+
+
+
+            <button id="btnFotos">
+
+                Ver nuestros recuerdos 📸
+
+            </button>
+
+
+
+            <!-- GALERÍA -->
+<div id="galeria" class="oculto">
+
+    <h2>Nuestros recuerdos ❤️</h2>
+
+    <div class="swiper mySwiper">
+
+        <div class="swiper-wrapper">
+
+            <div class="swiper-slide">
+                <img src="foto 1.jpg → foto1.jpg">
+            </div>
+
+            <div class="swiper-slide">
+                <img src="foto 2.jpg → foto2.jpg">
+            </div>
+
+            <div class="swiper-slide">
+                <img src="foto 3.jpg → foto3.jpg">
+            </div>
+
+            <div class="swiper-slide">
+                <img src="foto 4.jpg → foto4.jpg">
+            </div>
+
+            <div class="swiper-slide">
+                <img src="foto 5.jpg → foto5.jpg">
+            </div>
+
+            <div class="swiper-slide">
+                <img src="foto 6.jpg → foto6.jpg">
+            </div>
+
+            <!-- 🎥 VIDEO (correcto dentro del swiper) -->
+            <div class="swiper-slide">
+                <video controls style="width:100%; height:500px; object-fit:contain; border-radius:20px;">
+                    <source src="amor.mp4" type="video/mp4">
+                </video>
+            </div>
+
+        </div>
+
+        <div class="swiper-pagination"></div>
+
+    </div>
+
+</div>
+<div id="cartaFinal" class="oculto">
+
+    <div class="carta">
+
+        <h1>Mi amor ❤️</h1>
+
+        <p id="textoCarta"></p>
+
+        <h2 id="firma" style="display:none;">
+            Te amo con todo mi corazón ❤️🫶🏼 <br>
+            Feliz primer mes, mi amor…
+        </h2>
+
+    </div>
+
+</div>
+</div>
+
+<audio id="musica" autoplay loop>
+    <source src="musica.mp3" type="audio/mp3">
+</audio>
+</div>
+
+
+
+        </div>
+
+
+
+    </section>
+
+
+
+    <!-- Swiper -->
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+
+
+    <!-- Tu JS -->
+
+    <script src="script.js"></script>
+
+
+
+</body>
+
+
+
+</html> 
